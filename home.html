@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Web Anti Pelakor</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@600&display=swap');
+
+    body {
+      font-family: 'Orbitron', sans-serif;
+      background: linear-gradient(to right, #000000, #0a1a2f);
+      color: #e0f7fa;
+      text-align: center;
+      padding: 50px;
+      margin: 0;
+    }
+    h1 {
+      font-size: 3em;
+      color: #00d9ff;
+      text-shadow: 0 0 25px #00bfff, 0 0 40px #0099cc;
+      letter-spacing: 2px;
+      margin-bottom: 20px;
+      text-transform: uppercase;
+    }
+    .shield {
+      font-size: 80px;
+      color: #00d9ff;
+      text-shadow: 0 0 15px #00e5ff;
+      margin-bottom: 25px;
+      animation: glow 2s infinite alternate;
+    }
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #00e5ff; }
+      to { text-shadow: 0 0 30px #00bfff; }
+    }
+    .card {
+      background: rgba(10, 10, 30, 0.9);
+      border: 2px solid #00d9ff;
+      border-radius: 15px;
+      padding: 25px;
+      margin: 20px auto;
+      width: 70%;
+      box-shadow: 0 0 25px rgba(0,217,255,0.4);
+    }
+    h2 {
+      color: #00e5ff;
+      margin-bottom: 15px;
+      font-size: 1.6em;
+    }
+    ul {
+      text-align: left;
+      font-size: 1.1em;
+      line-height: 1.8;
+    }
+    li {
+      margin-bottom: 10px;
+    }
+    button {
+      background: #00d9ff;
+      color: #000;
+      border: none;
+      padding: 15px 25px;
+      border-radius: 8px;
+      font-size: 1.1em;
+      cursor: pointer;
+      font-weight: bold;
+      letter-spacing: 1px;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #008fb3;
+      color: white;
+      transform: scale(1.05);
+      box-shadow: 0 0 20px #00d9ff;
+    }
+    #result {
+      margin-top: 20px;
+      font-size: 1.3em;
+      color: #80ffea;
+      text-shadow: 0 0 10px #00f7ff;
+    }
+    footer {
+      margin-top: 40px;
+      padding: 15px;
+      font-size: 1em;
+      color: #00e5ff;
+      border-top: 1px solid #00d9ff;
+      text-shadow: 0 0 8px #00bfff;
+    }
+  </style>
+</head>
+<body>
+  <div class="shield">🛡️</div>
+  <h1>Web Anti Pelakor</h1>
+
+  <div class="card">
+    <h2>💙 Prinsip Setia</h2>
+    <ul>
+      <li>🔒 Setia adalah prioritas utama.</li>
+      <li>🗣️ Komunikasi jujur menjaga kepercayaan.</li>
+      <li>🛡️ Hubungan kuat = pelakor auto mental.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>🔍 Detector Pelakor</h2>
+    <p>Klik tombol di bawah untuk cek status hubunganmu:</p>
+    <button onclick="deteksiPelakor()">Aktifkan Detector</button>
+    <p id="result"></p>
+  </div>
+
+  <footer>
+    Web by : <strong>Arion</strong>
+  </footer>
+
+  <script>
+    function deteksiPelakor() {
+      const pesan = [
+        "✅ Hubunganmu aman! Kesetiaan terjaga 💙",
+        "⚠️ Waspada... jangan kasih celah 👀",
+        "🛡️ Pelakor terdeteksi, tapi mental kena aura setia 🚫",
+        "✨ Pasanganmu loyal, tetap jaga komunikasi!",
+        "💎 Hubunganmu solid, pelakor gak bisa tembus!"
+      ];
+      let random = Math.floor(Math.random() * pesan.length);
+      document.getElementById("result").innerText = pesan[random];
+    }
+  </script>
+</body>
+</html>
